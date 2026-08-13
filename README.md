@@ -268,6 +268,6 @@ Customer Churn Analysis Dashboard built in Power BI featuring customer demograph
 
 ## 👨‍💻 Author
 
-**Hamsa Hossam Ahmed**
+**Hamsa Hossam Rakha**
 
 AI & Data science Student, Passionate Data Analyst specializing in Power BI, SQL, Excel, and Business Intelligence solutions. Focused on transforming business data into actionable insights through interactive dashboards and analytics.
